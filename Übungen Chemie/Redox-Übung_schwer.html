@@ -1,0 +1,323 @@
+!DOCTYPE html>
+<html lang="de"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redox-Übung – Hauptgruppenmetalle und Nichtmetalle</title>
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg,#e6f4f1,#c7e3de);
+    margin:0;
+    padding:0;
+    color:#00353a;
+  }
+  header {
+    background:#00796b;
+    color:white;
+    text-align:center;
+    padding:1rem;
+  }
+  main {
+    max-width:900px;
+    margin:2rem auto;
+    background:white;
+    border-radius:12px;
+    padding:2rem;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+  select {
+    margin:0.25rem;
+    padding:0.35rem;
+    border-radius:6px;
+    border:1px solid #aac9cf;
+    background:#f2fbfa;
+    font-size:1rem;
+  }
+  /* Ladungsfelder optisch nach oben verschieben */
+  select.ladung-select {
+    vertical-align: super;
+    font-size:0.85em;
+    margin-left: 0.1rem;
+    margin-right: 0.1rem;
+  }
+  button {
+    background:#00796b;
+    color:white;
+    border:none;
+    padding:0.6rem 1.2rem;
+    border-radius:6px;
+    cursor:pointer;
+    transition:background 0.2s;
+    margin-top:0.6rem;
+  }
+  button:hover {background:#005f54;}
+  .feedback {margin-top:0.6rem;font-weight:bold;}
+  .ok {color:#007b2e;}
+  .error {color:#c62828;}
+  #neue {display:block;margin:2rem auto 0 auto;}
+  h2 {color:#005f54;}
+</style>
+</head>
+<body>
+<header><h1>Redoxreaktion: Übung zur Elektronenübertragung</h1></header>
+<main>
+  <div id="aufgabe" data-metall="{&quot;symbol&quot;:&quot;Mg&quot;,&quot;ladung&quot;:2}" data-nm="{&quot;symbol&quot;:&quot;N₂&quot;,&quot;ladung&quot;:3,&quot;ion&quot;:&quot;N&quot;,&quot;faktor&quot;:2}">
+    <h2>Aufgabe</h2>
+    <p><b>Reaktionspartner:</b> Mg + N₂</p>
+
+    <p><b>Oxidation:</b></p>
+    <div>
+      <select id="ox_n_atom"><option value="" selected="selected">#</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ox_atom">
+        <option value="">--Metall--</option>
+        <option value="Na">Na</option><option value="Mg" selected="selected">Mg</option><option value="Al">Al</option><option value="Ca">Ca</option><option value="K">K</option><option value="Be">Be</option><option value="Li">Li</option><option value="Ba">Ba</option>
+      </select>
+      →
+      <select id="ox_n_ion"><option value="" selected="selected">#</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ox_ion">
+        <option value="">--Ion--</option>
+        <option value="Na">Na</option><option value="Mg" selected="selected">Mg</option><option value="Al">Al</option><option value="Ca">Ca</option><option value="K">K</option><option value="Be">Be</option><option value="Li">Li</option><option value="Ba">Ba</option>
+      </select>
+      <select class="ladung-select" id="ox_ladung">
+    <option value="">--</option>
+    <option value="1+">¹⁺</option>
+    <option value="2+" selected="selected">²⁺</option>
+    <option value="3+">³⁺</option>
+    <option value="1-">¹⁻</option>
+    <option value="2-">²⁻</option>
+    <option value="3-">³⁻</option>
+  </select>
+      +
+      <select id="ox_n_e"><option value="">#</option><option value="1">1</option><option value="2" selected="selected">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select> e⁻
+    </div>
+
+    <p><b>Reduktion:</b></p>
+    <div>
+      <select id="red_n_atom"><option value="" selected="selected">#</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="red_atom">
+        <option value="">--Nichtmetall--</option>
+        <option value="Cl₂">Cl₂</option><option value="O₂">O₂</option><option value="F₂">F₂</option><option value="S">S</option><option value="N₂" selected="selected">N₂</option><option value="Br₂">Br₂</option><option value="I₂">I₂</option><option value="P">P</option>
+      </select>
+      +
+      <select id="red_n_e"><option value="">#</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected="selected">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select> e⁻ →
+      <select id="red_n_ion"><option value="">#</option><option value="1">1</option><option value="2" selected="selected">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="red_ion">
+        <option value="">--Ion--</option>
+        <option value="Cl">Cl</option><option value="O">O</option><option value="F">F</option><option value="S">S</option><option value="N" selected="selected">N</option><option value="Br">Br</option><option value="I">I</option><option value="P">P</option>
+      </select>
+      <select class="ladung-select" id="red_ladung">
+    <option value="">--</option>
+    <option value="1+">¹⁺</option>
+    <option value="2+">²⁺</option>
+    <option value="3+">³⁺</option>
+    <option value="1-">¹⁻</option>
+    <option value="2-">²⁻</option>
+    <option value="3-" selected="selected">³⁻</option>
+  </select>
+    </div>
+
+    <p><b>Gesamtreaktion:</b></p>
+    <div>
+      <select id="ges_n_m"><option value="">#</option><option value="1">1</option><option value="2">2</option><option value="3" selected="selected">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ges_m">
+        <option value="">--Metall--</option>
+        <option value="Na">Na</option><option value="Mg" selected="selected">Mg</option><option value="Al">Al</option><option value="Ca">Ca</option><option value="K">K</option><option value="Be">Be</option><option value="Li">Li</option><option value="Ba">Ba</option>
+      </select>
+      +
+      <select id="ges_n_nm"><option value="" selected="selected">#</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ges_nm">
+        <option value="">--Nichtmetall--</option>
+        <option value="Cl₂">Cl₂</option><option value="O₂">O₂</option><option value="F₂">F₂</option><option value="S">S</option><option value="N₂" selected="selected">N₂</option><option value="Br₂">Br₂</option><option value="I₂">I₂</option><option value="P">P</option>
+      </select>
+      →
+      <select id="ges_n_mion"><option value="">#</option><option value="1">1</option><option value="2">2</option><option value="3" selected="selected">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ges_mion">
+        <option value="">--Ion--</option>
+        <option value="Na">Na</option><option value="Mg" selected="selected">Mg</option><option value="Al">Al</option><option value="Ca">Ca</option><option value="K">K</option><option value="Be">Be</option><option value="Li">Li</option><option value="Ba">Ba</option>
+      </select>
+      <select class="ladung-select" id="ges_lad_mion">
+    <option value="">--</option>
+    <option value="1+">¹⁺</option>
+    <option value="2+" selected="selected">²⁺</option>
+    <option value="3+">³⁺</option>
+    <option value="1-">¹⁻</option>
+    <option value="2-">²⁻</option>
+    <option value="3-">³⁻</option>
+  </select>
+      +
+      <select id="ges_n_nmion"><option value="">#</option><option value="1">1</option><option value="2" selected="selected">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select>
+      <select id="ges_nmion">
+        <option value="">--Ion--</option>
+        <option value="Cl">Cl</option><option value="O">O</option><option value="F">F</option><option value="S">S</option><option value="N" selected="selected">N</option><option value="Br">Br</option><option value="I">I</option><option value="P">P</option>
+      </select>
+      <select class="ladung-select" id="ges_lad_nmion">
+    <option value="">--</option>
+    <option value="1+">¹⁺</option>
+    <option value="2+">²⁺</option>
+    <option value="3+" selected="selected">³⁺</option>
+    <option value="1-">¹⁻</option>
+    <option value="2-">²⁻</option>
+    <option value="3-">³⁻</option>
+  </select>
+    </div>
+  </div>
+  <button id="check">Überprüfen</button>
+  <div class="feedback ok" id="feedback">✅ Sehr gut! Elektronenanzahl und Ionenladungen stimmen.</div>
+  <button id="neue">🔄 Neue Aufgabe generieren</button>
+</main>
+
+<script>
+const metalle=[
+  {symbol:"Na",ladung:1},
+  {symbol:"Mg",ladung:2},
+  {symbol:"Al",ladung:3},
+  {symbol:"Ca",ladung:2},
+  {symbol:"K",ladung:1},
+  {symbol:"Be",ladung:2},
+  {symbol:"Li",ladung:1},
+  {symbol:"Ba",ladung:2}
+];
+const nichtmetalle=[
+  {symbol:"Cl₂",ladung:1,ion:"Cl",faktor:2},
+  {symbol:"O₂",ladung:2,ion:"O",faktor:2},
+  {symbol:"F₂",ladung:1,ion:"F",faktor:2},
+  {symbol:"S",ladung:2,ion:"S",faktor:1},
+  {symbol:"N₂",ladung:3,ion:"N",faktor:2},
+  {symbol:"Br₂",ladung:1,ion:"Br",faktor:2},
+  {symbol:"I₂",ladung:1,ion:"I",faktor:2},
+  {symbol:"P",ladung:3,ion:"P",faktor:1}
+];
+
+function zufall(n){return Math.floor(Math.random()*n);}
+
+function dropZahlen(){
+  return Array.from({length:10},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join("");
+}
+
+// Hochgestellte Ladeanzeigen
+function dropLadung(){
+  return `
+    <option value="">--</option>
+    <option value="1+">¹⁺</option>
+    <option value="2+">²⁺</option>
+    <option value="3+">³⁺</option>
+    <option value="1-">¹⁻</option>
+    <option value="2-">²⁻</option>
+    <option value="3-">³⁻</option>
+  `;
+}
+
+function generiereAufgabe(){
+  const cont=document.getElementById("aufgabe");
+  cont.innerHTML="";
+  const m=metalle[zufall(metalle.length)];
+  const nm=nichtmetalle[zufall(nichtmetalle.length)];
+
+  const html=`
+    <h2>Aufgabe</h2>
+    <p><b>Reaktionspartner:</b> ${m.symbol} + ${nm.symbol}</p>
+
+    <p><b>Oxidation:</b></p>
+    <div>
+      <select id="ox_n_atom"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ox_atom">
+        <option value="">--Metall--</option>
+        ${metalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      →
+      <select id="ox_n_ion"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ox_ion">
+        <option value="">--Ion--</option>
+        ${metalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      <select class="ladung-select" id="ox_ladung">${dropLadung()}</select>
+      +
+      <select id="ox_n_e"><option value="">#</option>${dropZahlen()}</select> e⁻
+    </div>
+
+    <p><b>Reduktion:</b></p>
+    <div>
+      <select id="red_n_atom"><option value="">#</option>${dropZahlen()}</select>
+      <select id="red_atom">
+        <option value="">--Nichtmetall--</option>
+        ${nichtmetalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      +
+      <select id="red_n_e"><option value="">#</option>${dropZahlen()}</select> e⁻ →
+      <select id="red_n_ion"><option value="">#</option>${dropZahlen()}</select>
+      <select id="red_ion">
+        <option value="">--Ion--</option>
+        ${nichtmetalle.map(x=>`<option value="${x.ion}">${x.ion}</option>`).join("")}
+      </select>
+      <select class="ladung-select" id="red_ladung">${dropLadung()}</select>
+    </div>
+
+    <p><b>Gesamtreaktion:</b></p>
+    <div>
+      <select id="ges_n_m"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ges_m">
+        <option value="">--Metall--</option>
+        ${metalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      +
+      <select id="ges_n_nm"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ges_nm">
+        <option value="">--Nichtmetall--</option>
+        ${nichtmetalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      →
+      <select id="ges_n_mion"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ges_mion">
+        <option value="">--Ion--</option>
+        ${metalle.map(x=>`<option value="${x.symbol}">${x.symbol}</option>`).join("")}
+      </select>
+      <select class="ladung-select" id="ges_lad_mion">${dropLadung()}</select>
+      +
+      <select id="ges_n_nmion"><option value="">#</option>${dropZahlen()}</select>
+      <select id="ges_nmion">
+        <option value="">--Ion--</option>
+        ${nichtmetalle.map(x=>`<option value="${x.ion}">${x.ion}</option>`).join("")}
+      </select>
+      <select class="ladung-select" id="ges_lad_nmion">${dropLadung()}</select>
+    </div>
+  `;
+  cont.innerHTML=html;
+  cont.dataset.metall=JSON.stringify(m);
+  cont.dataset.nm=JSON.stringify(nm);
+}
+
+function pruefen(){
+  const cont=document.getElementById("aufgabe");
+  const fb=document.getElementById("feedback");
+  const m=JSON.parse(cont.dataset.metall);
+  const nm=JSON.parse(cont.dataset.nm);
+
+  const ox_e=parseInt(document.getElementById("ox_n_e").value);
+  const red_e=parseInt(document.getElementById("red_n_e").value);
+  const ox_lad=document.getElementById("ox_ladung").value;
+  const red_lad=document.getElementById("red_ladung").value;
+
+  const erwarteteOx_e=m.ladung;
+  const erwarteteRed_e=nm.ladung*nm.faktor;
+  const erwarteteOxLad=`${m.ladung}+`;
+  const erwarteteRedLad=`${nm.ladung}-`;
+
+  if(ox_e===erwarteteOx_e && red_e===erwarteteRed_e &&
+     ox_lad===erwarteteOxLad && red_lad===erwarteteRedLad){
+      fb.textContent="✅ Sehr gut! Elektronenanzahl und Ionenladungen stimmen.";
+      fb.className="feedback ok";
+  }else{
+      fb.textContent="⚠️ Nicht korrekt. Überprüfe Elektronenanzahl und Ladungszahlen.";
+      fb.className="feedback error";
+  }
+}
+
+document.getElementById("check").addEventListener("click",pruefen);
+document.getElementById("neue").addEventListener("click",()=>{document.getElementById("feedback").textContent="";generiereAufgabe();});
+
+generiereAufgabe();
+</script>
+
+
+</body></html>
