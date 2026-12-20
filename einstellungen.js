@@ -4,7 +4,7 @@
 const PORTAL = {
   name: "Science & Code",
   motto: "Entdecken. Verstehen. Anwenden.",
-  lehrkraft: "[Vorname Nachname]",
+  lehrkraft: "[Dominik Hartl]",
   vorstellung: "Ich unterrichte Chemie, Physik und IT. Auf dieser Seite findest du Materialien für den Unterricht, Nachrichten zum Weiterlesen und kleine Aufgaben zum Ausprobieren."
 };
 
