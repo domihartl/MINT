@@ -31,7 +31,7 @@ const MATERIAL = {
     blatt: [],
     aufgabe: [],
     video: [],
-    interaktiv: [{],
+    interaktiv: [],
     quiz: [{ titel: "Vier Fragen zur IT", ziel: "#fachquiz" }],
     links: [{ titel: "klicksafe – Sicherheit im Netz", ziel: "https://www.klicksafe.de/" }]
   }
