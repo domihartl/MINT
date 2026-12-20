@@ -7,9 +7,9 @@
 const MATERIAL = {
   chemie: {
     stufen: [],
-    buch: [{ titel: "Grundwissen – Teilchen und Stoffe", ziel: "lernzettel.html#chemie" }],
+    buch: [{ titel: "Grundwissen – Teilchen und Stoffe", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
     blatt: [],
-    aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "lernzettel.html#wasser" }],
+    aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
     video: [],
     interaktiv: [{ titel: "Übung Redox Resktionen", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
     quiz: [{ titel: "Vier Fragen zur Chemie", ziel: "#fachquiz" }],
