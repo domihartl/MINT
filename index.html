@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Unterrichtsmaterialien, Lernhilfen und aktuelle Nachrichten für Chemie, Physik und IT.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <title>Lernportal</title>
+  <link rel="icon" href="bilder/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="einstellungen.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="wissen.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="oben" data-seite="index">
+  <a class="skip" href="#inhalt">Direkt zum Inhalt</a>
+  <!-- Kopf- und Fußzeile werden zentral in script.js gepflegt. -->
+  <header id="kopf"></header>
+  <noscript>Bitte aktiviere JavaScript für Navigation, Lernangebote und Nachrichten. <a href="index.html">Zur Startseite</a></noscript>
+  <main id="inhalt" class="start">
+    <div class="auftakt">
+      <section class="rahmen hero" aria-labelledby="titel">
+        <div class="willkommen">
+          <h1 id="titel">Entdecke die <br>Welt von <span>morgen.</span></h1>
+          <p>Von den kleinsten Teilchen über die Gesetze des Universums bis hin zur digitalen Zukunft. Entdecke spannende Themen aus Chemie, Physik und IT.</p>
+        </div>
+        <img class="leitbild" src="bilder/entdecken.svg" alt="" width="672" height="390" fetchpriority="high">
+      </section>
+    </div>
+
+    <section class="rahmen trio faecher" aria-label="Fach auswählen">
+      <a class="fachkarte fach chemie" href="chemie.html">
+        <img src="bilder/chemie.svg" alt="" width="220" height="232">
+        <h2>Chemie</h2>
+        <p>Entdecke die Welt der Stoffe, Atome und Reaktionen.</p>
+        <span class="cta">Chemie entdecken <svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#pfeil"></use></svg></span>
+      </a>
+      <a class="fachkarte fach physik" href="physik.html">
+        <img src="bilder/physik.svg" alt="" width="220" height="232">
+        <h2>Physik</h2>
+        <p>Verstehe die Kräfte und Gesetze unseres Universums.</p>
+        <span class="cta">Physik entdecken <svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#pfeil"></use></svg></span>
+      </a>
+      <a class="fachkarte fach it" href="it.html">
+        <img src="bilder/it.svg" alt="" width="220" height="232">
+        <h2>IT</h2>
+        <p>Gestalte die digitale Welt mit Code und Kreativität.</p>
+        <span class="cta">IT entdecken <svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#pfeil"></use></svg></span>
+      </a>
+    </section>
+
+    <section class="rahmen abschnitt" id="aktuelles" aria-labelledby="nachrichten">
+      <div class="abschnitt-kopf">
+        <h2 id="nachrichten"><svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#news"></use></svg> Neues aus Wissenschaft und Technik</h2>
+        <div class="filtergruppe" role="group" aria-label="Nachrichten nach Fach filtern">
+        <button class="filter alle" data-filter="alle" aria-pressed="true">Alle</button>
+        <button class="filter chemie" data-filter="chemie" aria-pressed="false">Chemie</button>
+        <button class="filter physik" data-filter="physik" aria-pressed="false">Physik</button>
+        <button class="filter it" data-filter="it" aria-pressed="false">IT</button>
+        </div>
+      </div>
+      <p class="nur-leser" id="anzahl" role="status"></p>
+      <div class="trio" id="meldungen"><p>Nachrichten werden geladen …</p></div>
+      <div class="news-fuss">
+        <p id="stand"></p>
+        <button class="sekundaer" id="mehr" hidden>Weitere Nachrichten anzeigen <svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#unten"></use></svg></button>
+      </div>
+    </section>
+
+    <section class="rahmen abschnitt" id="lernhilfen" aria-labelledby="lernen">
+      <div class="abschnitt-kopf">
+        <h2 id="lernen"><svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#buch"></use></svg> Lernhilfen</h2>
+        <a class="textlink" href="lernzettel.html">Alle Lernzettel &amp; Übungen <svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#pfeil"></use></svg></a>
+      </div>
+      <div class="duo">
+        <article class="box fakt">
+          <h3><svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#idee"></use></svg> Wusstest du schon?</h3>
+          <div id="fakt"></div>
+        </article>
+        <article class="box">
+          <h3><svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#quiz"></use></svg> Frage der Woche</h3>
+          <div id="quiz"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="fuss"></footer>
+</body>
+</html>

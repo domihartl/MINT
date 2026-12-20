@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Unterrichtsmaterialien, Lernhilfen und aktuelle Nachrichten für Chemie, Physik und IT.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <title>Lernzettel und Übungen</title>
+  <link rel="icon" href="bilder/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="einstellungen.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lernzettel.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="oben" data-seite="lernzettel">
+  <a class="skip" href="#inhalt">Direkt zum Inhalt</a>
+  <!-- Kopf- und Fußzeile werden zentral in script.js gepflegt. -->
+  <header id="kopf"></header>
+  <noscript>Bitte aktiviere JavaScript für Navigation, Lernangebote und Nachrichten. <a href="index.html">Zur Startseite</a></noscript>
+  <main id="inhalt" class="textseite">
+    <div class="rahmen schmal">
+      <a class="zurueck" href="index.html">← Startseite</a>
+      <h1>Lernzettel und Übungen</h1>
+      <nav class="spruenge" aria-label="Zu den Lernzetteln">
+        <a href="#chemie">Chemie</a><a href="#physik">Physik</a><a href="#it">IT</a>
+      </nav>
+      <article class="box chemie" id="chemie">
+        <h2>Chemie · Teilchen und Stoffe</h2>
+        <p>Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom. Das zeigt die Formel H₂O. Eine Zahl vor der Formel zählt ganze Moleküle. Die kleine 2 in der Formel zählt nur die H-Atome pro Molekül.</p>
+        <h3 id="wasser">Warum bleibt Wasserdampf Wasser?</h3>
+        <p>Erkläre mit dem Teilchenmodell, was beim Verdampfen mit den Molekülen passiert. Entsteht ein neuer Stoff?</p>
+        <details><summary>Lösung ansehen</summary><p>Die Abstände zwischen den Wassermolekülen werden im Mittel viel größer. Die H₂O-Moleküle selbst bleiben erhalten. Es ändert sich der Aggregatzustand.</p></details>
+        <h3 id="zaehlen">Teilchen zählen</h3>
+        <label for="anzahl-wasser">Anzahl der Wassermoleküle</label>
+        <input id="anzahl-wasser" type="range" min="1" max="20" value="3">
+        <output for="anzahl-wasser" id="atome"></output>
+        <a href="chemie.html">Zum Fach Chemie →</a>
+      </article>
+      <article class="box physik" id="physik">
+        <h2>Physik · Geschwindigkeit</h2>
+        <p>Die Durchschnittsgeschwindigkeit ist die zurückgelegte Strecke geteilt durch die benötigte Zeit. Für ein Ergebnis in km/h brauchst du die Strecke in Kilometern und die Zeit in Stunden. Teile Minuten durch 60, um Stunden zu erhalten.</p>
+        <h3 id="schulweg">Mit dem Fahrrad zur Schule</h3>
+        <p>Für deinen 4 km langen Schulweg brauchst du 15 Minuten. Wie schnell fährst du im Durchschnitt?</p>
+        <details><summary>Lösung ansehen</summary><p>15 Minuten sind eine Viertelstunde. 4 km ÷ 0,25 h = 16 km/h.</p></details>
+        <h3 id="tempo">Geschwindigkeit berechnen</h3>
+        <div class="eingaben">
+          <label>Strecke in km <input id="strecke" type="number" min="0" step="any" value="6" inputmode="decimal"></label>
+          <label>Zeit in Minuten <input id="zeit" type="number" min="0" step="any" value="30" inputmode="decimal"></label>
+        </div>
+        <output for="strecke zeit" id="ergebnis"></output>
+        <a href="physik.html">Zum Fach Physik →</a>
+      </article>
+      <article class="box it" id="it">
+        <h2>IT · Binärzahlen</h2>
+        <p>Ein Bit kann 0 oder 1 sein. Von rechts nach links verdoppelt sich der Wert jeder Stelle. Bei vier Bits sind das von links nach rechts 8, 4, 2 und 1. Addiere nur die Werte der eingeschalteten Stellen.</p>
+        <h3 id="bits">Eine Nachricht aus vier Bits</h3>
+        <p>Du empfängst die Folge 1101. Welche Dezimalzahl ist gemeint?</p>
+        <details><summary>Lösung ansehen</summary><p>Die erste, zweite und vierte Stelle sind eingeschaltet. 8 + 4 + 1 = 13.</p></details>
+        <h3 id="binaer">Binärzahlen ausprobieren</h3>
+        <p>Schalte einzelne Bits um und beobachte die Summe.</p>
+        <div id="schalter" role="group" aria-label="Binärstellen"></div>
+        <output id="summe"></output>
+        <a href="it.html">Zum Fach IT →</a>
+      </article>
+    </div>
+  </main>
+  <footer id="fuss"></footer>
+</body>
+</html>

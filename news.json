@@ -1,0 +1,302 @@
+{
+  "updatedAt": "2026-12-16T22:11:17+00:00",
+  "sources": {
+    "eth": "2026-12-16T22:11:17+00:00",
+    "wdp": "2026-12-16T22:11:17+00:00",
+    "klicksafe": "2026-12-16T22:11:17+00:00",
+    "netz": "2026-12-16T22:11:17+00:00"
+  },
+  "items": [
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Radiokarte vom Zentrum unserer Galaxis",
+      "url": "https://www.weltderphysik.de/universum/radioastronomie-radiokarte-vom-zentrum-unserer-galaxis",
+      "date": "2026-12-16T12:30:00+00:00"
+    },
+    {
+      "sourceId": "netz",
+      "source": "netzpolitik.org",
+      "subject": "it",
+      "title": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
+      "url": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
+      "date": "2026-12-16T11:53:32+00:00",
+      "author": "Ingo Dachwitz"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Besinnlichkeit trifft Bildschirmzeit: Tipps für friedliche Feiertage – mit und ohne Medien",
+      "url": "https://www.klicksafe.de/news/besinnlichkeit-trifft-bildschirmzeit-tipps-und-regeln-fuer-friedliche-feiertage-mit-und-ohne-medien",
+      "date": "2026-12-15T20:52:00+00:00",
+      "summary": "Die Feiertage stehen bevor und damit auch mehr Freizeit und ein höherer Medienkonsum."
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Tropische Wolken verstärken Erderwärmung",
+      "url": "https://www.weltderphysik.de/gebiet/erde/nachrichten/2026/klima-tropische-wolken-verstaerken-erderwaermung",
+      "date": "2026-12-15T10:15:00+00:00"
+    },
+    {
+      "sourceId": "netz",
+      "source": "netzpolitik.org",
+      "subject": "it",
+      "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
+      "url": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/",
+      "date": "2026-12-15T07:17:15+00:00",
+      "author": "Gastbeitrag"
+    },
+    {
+      "sourceId": "netz",
+      "source": "netzpolitik.org",
+      "subject": "it",
+      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
+      "date": "2026-12-11T14:11:47+00:00",
+      "author": "Esther Menhard"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Was sind die Geminiden?",
+      "url": "https://www.weltderphysik.de/thema/hinter-den-dingen/was-sind-die-geminiden",
+      "date": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Muse von Meta startet in Deutschland: Was sollten Nutzer*innen wissen?",
+      "url": "https://www.klicksafe.de/news/muse-von-meta-startet-in-deutschland-was-sollten-nutzerinnen-wissen",
+      "date": "2026-12-10T11:30:00+00:00",
+      "summary": "Mit Muse stellt der Tech-Konzern Meta seit dem 7."
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Sternentstehung kam trotz Gasvorrat zum Erliegen",
+      "url": "https://www.weltderphysik.de/universum/galaxien/sternentstehung-kam-trotz-gasvorrat-zum-erliegen",
+      "date": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "sourceId": "netz",
+      "source": "netzpolitik.org",
+      "subject": "it",
+      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
+      "url": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/",
+      "date": "2026-12-09T18:16:32+00:00",
+      "author": "Tomas Rudl"
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Mit Licht und Kochsalz ultraschnellen Elektronen auf der Spur",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/12/mit-licht-und-kochsalz-ultraschnellen-elektronen-auf-der-spur.html",
+      "date": "2026-12-09T16:00:00+00:00",
+      "author": "Michael Keller, Hochschulkommunikation",
+      "summary": "In den allerersten Momenten von chemischen Reaktionen bewegen sich zuerst die Elektronen. Einem internationalen Forschungsteam ist es erstmals gelungen, solche extrem schnellen Bewegungen von Elektronen in wässriger Kochsalzlösung auf der Attosekunden-Zeitskala zu untersuchen."
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Erwärmung trotz schwächeren Golfstroms",
+      "url": "https://www.weltderphysik.de/gebiet/erde/nachrichten/2026/atlantische-umwaelzzirkulation-erwaermung-trotz-schwaecheren-golfstroms",
+      "date": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Roman Telescope liefert erste Bilder",
+      "url": "https://www.weltderphysik.de/universum/weltraumteleskope/roman-telescope-liefert-erste-bilder",
+      "date": "2026-12-08T16:11:00+00:00"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Handykameras mit flüssigen Linsen",
+      "url": "https://www.weltderphysik.de/gebiet/technik/nachrichten/2026/optik-handykameras-mit-fluessigen-linsen",
+      "date": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Ein Smartphone unterm Weihnachtsbaum?",
+      "url": "https://www.klicksafe.de/news/ein-smartphone-unterm-weihnachtsbaum",
+      "date": "2026-12-08T11:00:00+00:00",
+      "summary": "Die Adventszeit hat begonnen und wie jedes Jahr überlegen viele Eltern, womit sie ihren Kindern am Weihnachtsabend eine besondere Freude bereiten könnten."
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "TOMMI Games Award an herausragende Spiele für Kinder vergeben",
+      "url": "https://www.klicksafe.de/news/tommi-games-award-an-herausragende-spiele-fuer-kinder-vergeben",
+      "date": "2026-12-07T10:00:00+00:00",
+      "summary": "Games gehören längst zu den beliebtesten Weihnachtswünschen von Kindern."
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Neue Antennen für ferne Himmelsobjekte",
+      "url": "https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/radioastronomie-meerkat-neue-antennen-fuer-ferne-himmelsobjekte",
+      "date": "2026-12-04T09:30:00+00:00"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Neuer Riesenkatalog der Milchstraße",
+      "url": "https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/gaia-neuer-riesenkatalog-der-milchstrasse",
+      "date": "2026-12-02T09:00:00+00:00"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Kinder-Smartwatches: Was Eltern vor dem Kauf wissen sollten",
+      "url": "https://www.klicksafe.de/news/kinder-smartwatches-was-eltern-vor-dem-kauf-wissen-sollten",
+      "date": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "„Riesenfortschritt für die Fertigungstechnik“",
+      "url": "https://www.weltderphysik.de/gebiet/technik/datenuebertragung-riesenfortschritt-fuer-die-fertigungstechnik",
+      "date": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "So erkennt man Fake Shops im Internet",
+      "url": "https://www.klicksafe.de/news/so-erkennt-man-fake-shops-im-internet",
+      "date": "2026-11-27T11:00:00+00:00",
+      "summary": "Black Friday, Cyber Monday und das Weihnachtsgeschäft - zum Jahresende überbieten sich Online-Händler mit Schnäppchen und Rabatten."
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "Raumsonde schlägt Krater in Asteroiden Dimorphos",
+      "url": "https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/hera-nasa-dart-raumsonde-schlaegt-krater-in-asteroiden-dimorphos",
+      "date": "2026-11-27T09:20:00+00:00"
+    },
+    {
+      "sourceId": "wdp",
+      "source": "Welt der Physik",
+      "subject": "physik",
+      "title": "4MOST beginnt mit Beobachtungen",
+      "url": "https://www.weltderphysik.de/gebiet/universum/optische-teleskope/vista-4most-beginnt-mit-beobachtungen",
+      "date": "2026-11-26T09:23:00+00:00"
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "So können Eltern ihre Kinder bei WhatsApp begleiten",
+      "url": "https://www.klicksafe.de/news/so-koennen-eltern-ihre-kinder-bei-whatsapp-begleiten",
+      "date": "2026-11-26T08:30:00+00:00",
+      "summary": "Möglichkeiten zur Elternbegleitung gibt es mittlerweile bei vielen populären Diensten wie zum Beispiel TikTok oder Instagram."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Wissenshunger: Wo Genuss auf Wissenschaft trifft",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/11/wissenshunger-wo-genuss-auf-wissenschaft-trifft.html",
+      "date": "2026-11-25T13:00:00+00:00",
+      "author": "Roland Baumann, Hochschulkommunikation",
+      "summary": "Warum wird Brot beim Backen goldbraun? Was macht eine Sauce cremig, und weshalb verändert ein Ei beim Kochen seine Konsistenz? Das soeben erschienene Kochbuch «Wissenshunger» der ETH Zürich erläutert die chemischen und physikalischen Prozesse, die in der Küche ablaufen."
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Neue Kampagne der UBSKM gegen sexuelle Gewalt im Netz",
+      "url": "https://www.klicksafe.de/news/neue-kampagne-der-ubskm-gegen-sexuelle-gewalt-im-netz",
+      "date": "2026-11-19T12:30:00+00:00",
+      "summary": "Mehr als ein Viertel aller Jugendlichen wird online von Erwachsenen mit sexuellen Absichten angesprochen."
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Sexualisierte Deepfakes: Eine reale Gefahr für Kinder und Jugendliche",
+      "url": "https://www.klicksafe.de/news/sexualisierte-deepfakes-eine-reale-gefahr-fuer-kinder-und-jugendliche",
+      "date": "2026-11-18T09:00:00+00:00",
+      "summary": "Sexualisierte Gewalt gegen Kinder und Jugendliche findet nicht nur im direkten persönlichen Umfeld, sondern auch zunehmend im digitalen Raum statt."
+    },
+    {
+      "sourceId": "klicksafe",
+      "source": "klicksafe",
+      "subject": "it",
+      "title": "Social Media zunehmend passiv genutzt – KI wird zum persönlichen Ratgeber",
+      "url": "https://www.klicksafe.de/news/social-media-zunehmend-passiv-genutzt-ki-wird-zum-persoenlichen-ratgeber",
+      "date": "2026-11-13T09:00:00+00:00",
+      "summary": "Zuschauen statt posten – Viele Jugendliche schauen auf Social Media vor allem Inhalte anderer an, statt selbst aktiv zu werden."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Wie aus Plastikabfällen höherwertige Produkte werden",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/11/wie-aus-plastikabfaellen-hoeherwertige-produkte-werden.html",
+      "date": "2026-11-05T07:00:00+00:00",
+      "author": "Daniel Meierhans, freier Autor",
+      "summary": "Ein Team von Forschenden der ETH Zürich verwandelt Abfälle aus Polyethylen und Polypropylen, zwei der weltweit am häufigsten gebrauchten Kunststoffe, in einen äusserst starken Klebstoff – und weiteres mehr."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Blick auf die Atome",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/09/globe-blick-auf-die-atome.html",
+      "date": "2026-10-27T07:00:00+00:00",
+      "author": "Adrian Ritter, Hochschulkommunikation",
+      "summary": "Stoffe lassen sich mit der Kernresonanzspektroskopie bis auf die Ebene einzelner Atome analysieren. Zahlreiche Forschungsgruppen der ETH Zürich nutzen die Technologie – unter anderem auf einem der weltweit leistungsstärksten Geräte."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Neue Methode macht Acrylglas-Recycling wirtschaftlich",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/10/neue-methode-macht-acrylglas-recycling-wirtschaftlich.html",
+      "date": "2026-10-19T06:00:00+00:00",
+      "author": "Peter Rüegg, Hochschulkommunikation",
+      "summary": "Billiger, besser, anwendbar: Forschende der ETH Zürich entwickeln ein neues Verfahren, um Acrylglas fast vollständig in seine einzelnen chemischen Grundbausteine zu zerlegen – ohne Lösungsmittel und ohne grossen Wärmeaufwand. Damit rückt dessen Recycling in greifbare Nähe."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Winzige OLED-Pixel lassen sich wie Mikrochips herstellen",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/09/winzige-oled-pixel-lassen-sich-wie-mikrochips-herstellen.html",
+      "date": "2026-09-23T05:00:00+00:00",
+      "author": "Fabio Bergamin, Hochschulkommunikation",
+      "summary": "Forschende der ETH Zürich haben einen Fotolack entwickelt, aus dem sie winzige farbige Leuchtpixel herstellen können – mögliche Bausteine für besonders kleine und scharfe Bildschirme."
+    },
+    {
+      "sourceId": "eth",
+      "source": "ETH Zürich",
+      "subject": "chemie",
+      "title": "Auf Mikrobenjagd im Moor",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/09/globe-auf-mikrobenjagd-im-moor.html",
+      "date": "2026-09-15T06:00:00+00:00",
+      "author": "Peter Rüegg, Hochschulkommunikation",
+      "summary": "Moore stecken voller Geheimnisse. Eines der grössten sind seine Mikroorganismen. Welche Rolle diese in diesem Ökosystem spielen, wollen ETH-Forschende nun herausfinden. Eine Reportage aus dem Entlebuch."
+    }
+  ]
+}

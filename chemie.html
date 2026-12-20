@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Unterrichtsmaterialien, Lernhilfen und aktuelle Nachrichten für Chemie, Physik und IT.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <title>Chemie</title>
+  <link rel="icon" href="bilder/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="schrift/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="einstellungen.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="materialien.js"></script>
+  <script defer src="wissen.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="oben" data-seite="chemie">
+  <a class="skip" href="#inhalt">Direkt zum Inhalt</a>
+  <!-- Kopf- und Fußzeile werden zentral in script.js gepflegt. -->
+  <header id="kopf"></header>
+  <noscript>Bitte aktiviere JavaScript für Navigation, Lernangebote und Nachrichten. <a href="index.html">Zur Startseite</a></noscript>
+  <main id="inhalt" class="fachseite chemie">
+    <div class="rahmen">
+      <a class="zurueck" href="index.html">← Startseite</a>
+      <section class="fach chemie banner">
+        <div><h1>Chemie</h1><p>Entdecke die Welt der Stoffe, Atome und Reaktionen.</p></div>
+        <img src="bilder/chemie.svg" alt="" width="220" height="232">
+      </section>
+      <!-- Die Listen, Links und Texte für alle acht Bereiche stehen in materialien.js. -->
+      <section aria-label="Angebote für Chemie" id="kategorien"></section>
+      <section class="box" id="fachquiz" aria-labelledby="quiztitel">
+        <h2 id="quiztitel"><svg class="icon" aria-hidden="true"><use href="bilder/symbole.svg#quiz"></use></svg> Quiz für Chemie</h2>
+        <div id="quiz"></div>
+      </section>
+    </div>
+  </main>
+  <footer id="fuss"></footer>
+</body>
+</html>
