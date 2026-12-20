@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Gemeinsame Strichsymbole, die Farbe wird von CSS übernommen. -->
+  <symbol id="mond" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 1 1 11 3a7 7 0 0 0 9.9 10Z"/></symbol>
+  <symbol id="sonne" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></symbol>
+  <symbol id="menue" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="pfeil" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="oben" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="extern" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="unten" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="chemie" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15c3-3 6 2 10 0"/></symbol>
+  <symbol id="physik" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="4" ry="11" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="it" viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="news" viewBox="0 0 24 24"><path d="M4 21h15a2 2 0 0 0 2-2V4a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v15a2 2 0 0 1-4 0V7h4M10 8h7M10 12h7M10 16h4"/></symbol>
+  <symbol id="uhr" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="idee" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM9 20h6m-5 3h4"/></symbol>
+  <symbol id="quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9c0-4 6-4 6 0 0 3-3 2-3 5m0 3h.01"/></symbol>
+  <symbol id="blatt" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 5h6"/></symbol>
+  <symbol id="stufen" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5ZM5 10v7l7 3 7-3v-7m3-2v8"/></symbol>
+  <symbol id="buch" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></symbol>
+  <symbol id="aufgabe" viewBox="0 0 24 24"><path d="m4 16 13-13 4 4L8 20l-5 1Zm10-10 4 4"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 8 6 4-6 4Z"/></symbol>
+  <symbol id="interaktiv" viewBox="0 0 24 24"><path d="m6 6 15 6-6 2-2 7ZM2 9h1m6-7v1m-6 0 1 1"/></symbol>
+  <symbol id="links" viewBox="0 0 24 24"><path d="m10 7 3-3a5 5 0 0 1 7 7l-3 3m-3 3-3 3a5 5 0 0 1-7-7l3-3M8 16l8-8"/></symbol>
+</svg>

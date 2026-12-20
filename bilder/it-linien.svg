@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#a47afe">
+  <!-- Dezente Fachzeichnung für Karten ohne Textauszug. -->
+  <defs>
+    <pattern id="raster" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.1" fill="#a47afe" opacity=".4" stroke="none"/>
+    </pattern>
+  </defs>
+  <rect x="3" y="0" width="354" height="112" fill="url(#raster)" stroke="none"/>
+  <g stroke-width="1.65" stroke-linejoin="round">
+    <path d="M0 35H53L68 20h45"/><circle cx="117" cy="20" r="3.3"/>
+    <path d="M360 5H223L208 20h-41"/><circle cx="163" cy="20" r="3.3"/>
+    <path d="M0 45H71L86 30h45"/><circle cx="135" cy="30" r="3.3"/>
+    <path d="M360 15H241L226 30h-41"/><circle cx="181" cy="30" r="3.3"/>
+    <path d="M0 55H89L104 40h45"/><circle cx="153" cy="40" r="3.3"/>
+    <path d="M360 25H259L244 40h-41"/><circle cx="199" cy="40" r="3.3"/>
+    <path d="M0 65H107L122 50h45"/><circle cx="171" cy="50" r="3.3"/>
+    <path d="M360 35H277L262 50h-41"/><circle cx="217" cy="50" r="3.3"/>
+    <path d="M0 40H120L140 60h45"/><circle cx="189" cy="60" r="3.3"/>
+    <path d="M360 80H300L280 60h-41"/><circle cx="235" cy="60" r="3.3"/>
+    <path d="M0 50H138L158 70h45"/><circle cx="207" cy="70" r="3.3"/>
+    <path d="M360 90H318L298 70h-41"/><circle cx="253" cy="70" r="3.3"/>
+    <path d="M0 60H156L176 80h45"/><circle cx="225" cy="80" r="3.3"/>
+    <path d="M360 100H336L316 80h-41"/><circle cx="271" cy="80" r="3.3"/>
+    <path d="M0 70H174L194 90h45"/><circle cx="243" cy="90" r="3.3"/>
+    <path d="M360 110H354L334 90h-41"/><circle cx="289" cy="90" r="3.3"/>
+  </g>
+</svg>

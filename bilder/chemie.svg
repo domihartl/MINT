@@ -1,0 +1,101 @@
+<svg viewBox="0 0 220 232" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!-- Eigene Vektorgrafik für das Lernportal. Alle Farbverläufe sind lokal. -->
+<defs>
+<radialGradient id="glint" cx="0.5" cy="0.5" r="0.5"><stop offset="0.0" stop-color="#ffffff" stop-opacity=".86"/><stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge" x2="0.4" y2="1"><stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1.0" stop-color="#ffffff" stop-opacity=".65"/></linearGradient>
+<radialGradient id="reflex" cx="0.44" cy="0.38" r="0.64"><stop offset="0.0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.333" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.667" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1.0" stop-color="#ffffff" stop-opacity=".42"/></radialGradient>
+<radialGradient id="aquaG" cx="0.28" cy="0.19" r="0.82"><stop offset="0.0" stop-color="#e5ffff"/><stop offset="0.2" stop-color="#78fff8"/><stop offset="0.4" stop-color="#19dacc"/><stop offset="0.6" stop-color="#00ab9c"/><stop offset="0.8" stop-color="#008986"/><stop offset="1.0" stop-color="#13dcca"/></radialGradient>
+<g id="aqua"><ellipse cx="0" cy="0" rx="50" ry="50" fill="url(#aquaG)" opacity="1" />
+<ellipse cx="0" cy="0" rx="49.8" ry="49.8" fill="url(#reflex)" opacity="1" />
+<ellipse cx="-17" cy="-29" rx="26" ry="13" fill="url(#glint)" opacity="0.95" transform="rotate(-27 -17 -29)"/>
+<ellipse cx="-19" cy="-31" rx="10" ry="4" fill="white" opacity="0.84" transform="rotate(-27 -19 -31)"/>
+<path d="M-42 -15A45 45 0 0 1 1 -45" stroke="white" stroke-width="2" opacity="0.66" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 43 Q36 37 43 14" stroke="white" stroke-width="2" opacity="0.42" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-34 25Q-24 40 -7 41" stroke="white" stroke-width="1.8" opacity="0.22" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<linearGradient id="glas" x2="1" y2="0"><stop offset="0.0" stop-color="#11bdac" stop-opacity="0.65"/><stop offset="0.2" stop-color="#ffffff" stop-opacity="0.86"/><stop offset="0.4" stop-color="#90ffdf" stop-opacity="0.18"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.62"/><stop offset="0.8" stop-color="#0cb9a6" stop-opacity="0.54"/><stop offset="1.0" stop-color="#65ecce" stop-opacity="0.85"/></linearGradient>
+<linearGradient id="liquid" x2="0.55" y2="1"><stop offset="0.0" stop-color="#7effcf"/><stop offset="0.25" stop-color="#00e694"/><stop offset="0.5" stop-color="#06c790"/><stop offset="0.75" stop-color="#00ac88"/><stop offset="1.0" stop-color="#008775"/></linearGradient>
+<linearGradient id="refl" x2="1" y2="0"><stop offset="0.0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.167" stop-color="#ffffff" stop-opacity="0.66"/><stop offset="0.333" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.667" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.833" stop-color="#007361" stop-opacity="0.55"/><stop offset="1.0" stop-color="#ffffff" stop-opacity="0.65"/></linearGradient>
+<linearGradient id="rim" x2="0.8" y2="0.1"><stop offset="0.0" stop-color="#18bca7"/><stop offset="0.25" stop-color="#9affeb"/><stop offset="0.5" stop-color="#ffffff"/><stop offset="0.75" stop-color="#39d9bc"/><stop offset="1.0" stop-color="#0aa899"/></linearGradient>
+<radialGradient id="shade" cx="0.5" cy="0.5" r="0.5"><stop offset="0.0" stop-color="#007d6c" stop-opacity="0.26"/><stop offset="1.0" stop-color="#18c698" stop-opacity="0"/></radialGradient>
+<radialGradient id="bubble" cx="0.5" cy="0.5" r="0.5"><stop offset="0.0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="1.0" stop-color="#ffffff" stop-opacity="0.65"/></radialGradient>
+
+</defs>
+<style>
+/* Aufsteigende Gasblasen. Bei reduzierter Bewegung bleibt die Grafik ruhig. */
+@media (prefers-reduced-motion:no-preference) {
+ .blase{animation:steigen 4s ease-in-out infinite}
+ @keyframes steigen{0%{opacity:0;transform:translateY(12px)}30%,70%{opacity:1}100%{opacity:0;transform:translateY(-15px)}}
+}
+</style>
+<ellipse cx="114" cy="215" rx="76" ry="11" fill="url(#shade)" opacity="1" />
+<g transform="translate(48 76) scale(0.6)"><path d="M0 -18 16 -9V9L0 18 -16 9V-9Z" stroke="#01b497" stroke-width="1.45" opacity="0.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="16" cy="-9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+<ellipse cx="-16" cy="9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+</g>
+<g transform="translate(176 84) scale(0.72)"><path d="M0 -18 16 -9V9L0 18 -16 9V-9Z" stroke="#01b497" stroke-width="1.45" opacity="0.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="16" cy="-9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+<ellipse cx="-16" cy="9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+</g>
+<g transform="translate(199 97) scale(0.72)"><path d="M0 -18 16 -9V9L0 18 -16 9V-9Z" stroke="#01b497" stroke-width="1.45" opacity="0.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="16" cy="-9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+<ellipse cx="-16" cy="9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+</g>
+<g transform="translate(193 177) scale(0.6)"><path d="M0 -18 16 -9V9L0 18 -16 9V-9Z" stroke="#01b497" stroke-width="1.45" opacity="0.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="16" cy="-9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+<ellipse cx="-16" cy="9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+</g>
+<g transform="translate(39 127) scale(0.56)"><path d="M0 -18 16 -9V9L0 18 -16 9V-9Z" stroke="#01b497" stroke-width="1.45" opacity="0.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="16" cy="-9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+<ellipse cx="-16" cy="9" rx="3.8" ry="3.8" fill="#26c8a9" opacity="0.64" />
+</g>
+<g transform="rotate(12 116 122)">
+<path d="M96 48V104L50 185Q40 207 65 210H166Q192 207 182 185L136 104V48Z" fill="url(#glas)" stroke="#47c8ba" stroke-width="2.2"/><path d="M102 57V107L56 188Q49 204 66 205H164Q182 204 176 189L131 106V51" stroke="white" stroke-width="4" opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86 134 Q110 123 145 121L176 186Q184 203 164 204H66Q49 204 56 187Z" fill="url(#liquid)"/><path d="M86 134Q114 111 145 121Q131 139 86 134" fill="#6affd4" stroke="#adffdf" stroke-width="1.6"/><path d="M96 48V104L50 185Q40 207 65 210H166Q192 207 182 185L136 104V48Z" fill="url(#refl)"/><path d="M108 56V108L87 146M82 155 68 183M61 194Q60 199 67 199H127" stroke="white" stroke-width="4" opacity="0.78" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M135 111 148 137M178 187Q188 205 164 207" stroke="white" stroke-width="2" opacity="0.79" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.0 92h-12" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.0 106h-7" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M138.5 120h-12" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M146.0 134h-7" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M153.5 148h-12" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M161.0 162h-7" stroke="white" stroke-width="2.4" opacity="0.95" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="91" y="41" width="50" height="14" rx="6" fill="url(#rim)" stroke="#22b8a0" stroke-width="1.4"/><ellipse cx="116" cy="43" rx="24.5" ry="5" fill="#30ddc2" opacity="1" stroke="white" stroke-width="2"/>
+<ellipse cx="116" cy="43" rx="19" ry="3" fill="#27aa9f" opacity="1" />
+<path d="M96 49H119" stroke="white" stroke-width="2" opacity="0.88" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="96" cy="154" rx="3.4" ry="3.4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="87" cy="146" rx="1" ry="1" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="92" cy="167" rx="3.4" ry="3.4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="118" cy="145" rx="4" ry="4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="142" cy="161" rx="2.5" ry="2.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="94" cy="159" rx="4" ry="4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="96" cy="185" rx="3.4" ry="3.4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="130" cy="146" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="120" cy="179" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="127" cy="181" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="87" cy="144" rx="1.5" ry="1.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="93" cy="154" rx="1" ry="1" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="96" cy="146" rx="1.5" ry="1.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="121" cy="149" rx="1.5" ry="1.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="143" cy="169" rx="4" ry="4" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="103" cy="166" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="101" cy="179" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="95" cy="161" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="135" cy="167" rx="1.5" ry="1.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="128" cy="153" rx="2.5" ry="2.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="97" cy="160" rx="2.5" ry="2.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="142" cy="173" rx="2.5" ry="2.5" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="104" cy="192" rx="2" ry="2" fill="url(#bubble)" opacity="0.82" />
+<ellipse cx="130" cy="178" rx="2.5" ry="2.5" fill="url(#bubble)" opacity="0.82" />
+</g><g class="blase" style="animation-delay:-0.0s"><use xlink:href="#aqua" transform="translate(130 20) scale(0.12)"/>
+</g><g class="blase" style="animation-delay:-0.6s"><use xlink:href="#aqua" transform="translate(156 36) scale(0.1)"/>
+</g><g class="blase" style="animation-delay:-1.3s"><use xlink:href="#aqua" transform="translate(120 83) scale(0.08)"/>
+</g><g class="blase" style="animation-delay:-1.9s"><use xlink:href="#aqua" transform="translate(139 66) scale(0.052)"/>
+</g><g class="blase" style="animation-delay:-2.5s"><use xlink:href="#aqua" transform="translate(111 40) scale(0.06)"/>
+</g><g class="blase" style="animation-delay:-3.1s"><use xlink:href="#aqua" transform="translate(153 9) scale(0.052)"/>
+</g><g class="blase" style="animation-delay:-3.8s"><use xlink:href="#aqua" transform="translate(79 99) scale(0.1)"/>
+</g><g class="blase" style="animation-delay:-4.4s"><use xlink:href="#aqua" transform="translate(170 121) scale(0.06)"/>
+</g><g class="blase" style="animation-delay:-5.0s"><use xlink:href="#aqua" transform="translate(96 15) scale(0.04)"/>
+</g><path transform="translate(53 155) scale(0.8)" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10" fill="#1ad3b0"/>
+<path transform="translate(166 61) scale(0.6)" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10" fill="#16d5b6"/>
+
+</svg>

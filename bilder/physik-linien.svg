@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 112" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#489aff">
+  <!-- Dezente Fachzeichnung für Karten ohne Textauszug. -->
+  <defs>
+    <pattern id="raster" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.1" fill="#489aff" opacity=".4" stroke="none"/>
+    </pattern>
+  </defs>
+  <rect x="3" y="0" width="354" height="112" fill="url(#raster)" stroke="none"/>
+  <path d="M0 65C82 69 96 -42 184 46S286 45 360 19" stroke-width="1.2"/>
+  <path d="M0 67C82 65 96 -34 184 49S286 39 360 23" stroke-width="1.2"/>
+  <path d="M0 69C82 61 96 -26 184 52S286 33 360 27" stroke-width="1.2"/>
+  <path d="M0 71C82 57 96 -18 184 55S286 27 360 31" stroke-width="1.2"/>
+  <path d="M0 73C82 53 96 -10 184 58S286 21 360 35" stroke-width="1.2"/>
+  <path d="M0 75C82 49 96 -2 184 61S286 15 360 39" stroke-width="1.2"/>
+  <path d="M0 77C82 45 96 6 184 64S286 9 360 43" stroke-width="1.2"/>
+  <path d="M0 79C82 41 96 14 184 67S286 3 360 47" stroke-width="1.2"/>
+  <path d="M0 81C82 37 96 22 184 70S286 -3 360 51" stroke-width="1.2"/>
+  <path d="M0 83C82 33 96 30 184 73S286 -9 360 55" stroke-width="1.2"/>
+  <path d="M0 85C82 29 96 38 184 76S286 -15 360 59" stroke-width="1.2"/>
+  <path d="M0 87C82 25 96 46 184 79S286 -21 360 63" stroke-width="1.2"/>
+  <path d="M0 89C82 21 96 54 184 82S286 -27 360 67" stroke-width="1.2"/>
+
+</svg>
