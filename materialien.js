@@ -7,11 +7,11 @@
 const MATERIAL = {
   chemie: {
     stufen: [],
-    buch: [{ titel: "Grundwissen – Teilchen und Stoffe", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
+    buch: [{ titel: "Grundwissen – Teilchen und Stoffe", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
     blatt: [],
-    aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
+    aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
     video: [],
-    interaktiv: [{ titel: "Übung Redox Resktionen", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
+    interaktiv: [{ titel: "Übung Redox Reaktionen", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
     quiz: [{ titel: "Vier Fragen zur Chemie", ziel: "#fachquiz" }],
     links: [{ titel: "ETH Zürich – Forschung und Wissenschaft", ziel: "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news.html" }]
   },
