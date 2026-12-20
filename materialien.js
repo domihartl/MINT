@@ -7,9 +7,9 @@
 const MATERIAL = {
   chemie: {
     stufen: [],
-    buch: [{ titel: "Grundwissen – Teilchen und Stoffe", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
+    buch: [],
     blatt: [],
-    aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
+    aufgabe: [],
     video: [],
     interaktiv: [{ titel: "Übung Redox Reaktionen", ziel: "Übungen Chemie/Redox-Übung_schwer.html" }],
     quiz: [{ titel: "Vier Fragen zur Chemie", ziel: "#fachquiz" }],
@@ -17,21 +17,21 @@ const MATERIAL = {
   },
   physik: {
     stufen: [],
-    buch: [{ titel: "Grundwissen – Geschwindigkeit", ziel: "lernzettel.html#physik" }],
+    buch: [],
     blatt: [],
-    aufgabe: [{ titel: "Mit dem Fahrrad zur Schule", ziel: "lernzettel.html#schulweg" }],
+    aufgabe: [],
     video: [],
-    interaktiv: [{ titel: "Geschwindigkeit berechnen", ziel: "lernzettel.html#tempo" }],
+    interaktiv: [],
     quiz: [{ titel: "Vier Fragen zur Physik", ziel: "#fachquiz" }],
     links: [{ titel: "Welt der Physik", ziel: "https://www.weltderphysik.de/" }]
   },
   it: {
     stufen: [],
-    buch: [{ titel: "Grundwissen – Binärzahlen", ziel: "lernzettel.html#it" }],
+    buch: [],
     blatt: [],
-    aufgabe: [{ titel: "Eine Nachricht aus vier Bits", ziel: "lernzettel.html#bits" }],
+    aufgabe: [],
     video: [],
-    interaktiv: [{ titel: "Binärzahlen ausprobieren", ziel: "lernzettel.html#binaer" }],
+    interaktiv: [{],
     quiz: [{ titel: "Vier Fragen zur IT", ziel: "#fachquiz" }],
     links: [{ titel: "klicksafe – Sicherheit im Netz", ziel: "https://www.klicksafe.de/" }]
   }
