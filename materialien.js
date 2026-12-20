@@ -11,7 +11,7 @@ const MATERIAL = {
     blatt: [],
     aufgabe: [{ titel: "Wasser im Teilchenmodell", ziel: "lernzettel.html#wasser" }],
     video: [],
-    interaktiv: [{ titel: "Teilchen zählen", ziel: "lernzettel.html#zaehlen" }],
+    interaktiv: [{ titel: "Übung Redox Resktionen", ziel: "Übungen Chemie/Redox-Übungen_schwer.html" }],
     quiz: [{ titel: "Vier Fragen zur Chemie", ziel: "#fachquiz" }],
     links: [{ titel: "ETH Zürich – Forschung und Wissenschaft", ziel: "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news.html" }]
   },
