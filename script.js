@@ -306,7 +306,7 @@ function lernhilfen() {
 }
 
 function fachseite() {
-  const kategorien = { stufen: "Jahrgangsstufen", buch: "Unterrichtsmaterialien", blatt: "Arbeitsblätter",
+  const kategorien = { stufen: "Animationen", buch: "Unterrichtsmaterialien", blatt: "Arbeitsblätter",
     aufgabe: "Übungen", video: "Erklärvideos", interaktiv: "Interaktive Lernangebote", quiz: "Quiz", links: "Weiterführende Links" };
   for (const [id, titel] of Object.entries(kategorien)) {
     const box = element("section", "box kategorie");
